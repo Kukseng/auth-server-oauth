@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/authdb
+    username: postgres
+    password: seng1234
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create-drop  # automatically create/update tables
+    show-sql: true       # logs SQL statements
+    properties:
+      hibernate:
+        format_sql: true
+
+# Optional: change server port if needed
+server:
+  port: 9000
+
+# Optional: logging
+logging:
+  level:
+    org.hibernate.SQL: DEBUG
+    org.hibernate.type.descriptor.sql.BasicBinder: TRACE
